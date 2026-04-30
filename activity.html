@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Діяльність | Лахманюк Г.В.</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-padding-top: 120px; }
+        .section-padding { padding: 100px 0; }
+        
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .activity-card {
+            background: white;
+            padding: 50px 40px;
+            border-radius: 40px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.03);
+            border: 1px solid rgba(0,0,0,0.02);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .activity-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            opacity: 0;
+            z-index: -1;
+            transition: opacity 0.4s ease;
+        }
+
+        .activity-card:hover {
+            transform: translateY(-15px);
+            color: white;
+        }
+
+        .activity-card:hover::before {
+            opacity: 1;
+        }
+
+        .activity-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            transition: color 0.4s ease;
+        }
+
+        .activity-card:hover i {
+            color: white;
+        }
+
+        .activity-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .tasks-box {
+            background: white;
+            padding: 60px;
+            border-radius: 50px;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.05);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .task-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .task-list li {
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .task-list li i {
+            margin-right: 15px;
+            color: #10b981;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                ІНТЕРАКТИВНЕ <b>ПОРТФОЛІО</b>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Головна</a>
+                <a href="product.html">Продукт</a>
+                <a href="activity.html" class="active">Діяльність</a>
+                <a href="science.html">Наука</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-premium" style="min-height: 50vh; background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(30, 58, 138, 0.8)), url('https://images.unsplash.com/photo-1581092921461-eab62e92bc61?auto=format&fit=crop&q=80&w=1920'); background-size: cover; background-position: center; display: flex; align-items: center; color: white;">
+        <div class="container">
+            <div class="animate-in" style="text-align: center;">
+                <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Напрямки діяльності</h1>
+                <p style="font-size: 1.4rem; opacity: 0.9; max-width: 800px; margin: 0 auto;">Практична реалізація навичок системного адміністрування та технічної підтримки</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="activity-grid">
+                <div class="activity-card reveal">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h3>Допомога з технікою</h3>
+                    <p>Проведення повної діагностики та базового технічного обслуговування комп'ютерної техніки в навчальних класах закладу.</p>
+                </div>
+                <div class="activity-card reveal" style="transition-delay: 0.1s;">
+                    <i class="fa-solid fa-gears"></i>
+                    <h3>Налаштування програм</h3>
+                    <p>Інсталяція та конфігурація спеціалізованого ПЗ для забезпечення безперервного та ефективного освітнього процесу.</p>
+                </div>
+                <div class="activity-card reveal" style="transition-delay: 0.2s;">
+                    <i class="fa-solid fa-headset"></i>
+                    <h3>Підтримка користувачів</h3>
+                    <p>Консультування викладачів щодо використання хмарних сервісів (Google Workspace) та онлайн-платформ дистанційного навчання.</p>
+                </div>
+            </div>
+
+            <div class="tasks-box reveal">
+                <h2 style="text-align: center; font-size: 2.2rem; margin-bottom: 40px;">Ключові завдання інженера</h2>
+                <ul class="task-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Оновлення ПЗ адміністрації</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Налаштування локальної мережі</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Обслуговування мультимедіа</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Оптимізація роботи серверів</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Забезпечення стабільного Інтернету</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Технічний аудит обладнання</li>
+                </ul>
+                <div style="margin-top: 40px; text-align: center;">
+                    <p style="color: var(--text-muted); font-style: italic;">Кожне завдання було виконано з дотриманням стандартів безпеки та технічних вимог закладу.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--dark); color: white; padding: 80px 0 40px; border-radius: 60px 60px 0 0; margin-top: 40px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; margin-bottom: 60px;">
+                <div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 20px;">ІНТЕРАКТИВНЕ ПОРТФОЛІО</h3>
+                    <p style="opacity: 0.6; font-size: 0.9rem; margin-bottom: 20px;">Звіт про проходження виробничої практики магістрантки спеціальності 122 «Комп'ютерні науки».</p>
+                    <p style="font-weight: 700;">КНУ ім. Василя Стефаника</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Навігація</h4>
+                    <ul style="list-style: none; padding: 0; opacity: 0.6; line-height: 2;">
+                        <li><a href="index.html" style="color: white; text-decoration: none;">Головна</a></li>
+                        <li><a href="product.html" style="color: white; text-decoration: none;">Продукт</a></li>
+                        <li><a href="activity.html" style="color: white; text-decoration: none;">Діяльність</a></li>
+                        <li><a href="science.html" style="color: white; text-decoration: none;">Наука</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">База практики</h4>
+                    <ul style="list-style: none; padding: 0; opacity: 0.6; line-height: 2;">
+                        <li><i class="fa-solid fa-school" style="margin-right: 10px;"></i> Струпківський ліцей</li>
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 10px;"></i> с. Струпків, вул. Шевченка, 30</li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 10px;"></i> school_str@ukr.net</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px; opacity: 0.4; font-size: 0.8rem;">
+                <p>&copy; 2026 Лахманюк Ганна Володимирівна. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+
+            // Back to Top visibility
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 500) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        }
+
+        document.getElementById('backToTop').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>

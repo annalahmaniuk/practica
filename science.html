@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наукова складова | Лахманюк Г.В.</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-padding-top: 120px; }
+        .section-padding { padding: 100px 0; }
+        
+        .science-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .science-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .gamma-card {
+            background: #fdf8f3; /* Світлий бежевий як на скріншоті Gamma */
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .gamma-card h4 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #4a3f35;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .gamma-card p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #6b5f54;
+        }
+
+        .results-box {
+            background: white;
+            padding: 60px;
+            border-radius: 40px;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.05);
+            margin-bottom: 60px;
+        }
+
+        .conclusion-section {
+            background: #1e293b;
+            color: white;
+            padding: 80px;
+            border-radius: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .conclusion-section::after {
+            content: "\f10d";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            top: 40px; right: 60px;
+            font-size: 8rem;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                ІНТЕРАКТИВНЕ <b>ПОРТФОЛІО</b>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Головна</a>
+                <a href="product.html">Продукт</a>
+                <a href="activity.html">Діяльність</a>
+                <a href="science.html" class="active">Наука</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-premium" style="min-height: 40vh; background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(30, 58, 138, 0.9)), url('https://images.unsplash.com/photo-1454165833267-028cc21e78e7?auto=format&fit=crop&q=80&w=1920'); background-size: cover; background-position: center; display: flex; align-items: center; color: white;">
+        <div class="container">
+            <div class="animate-in" style="text-align: center;">
+                <h1 style="font-size: 3.5rem; margin-bottom: 10px;">Наукова складова</h1>
+                <p style="font-size: 1.2rem; opacity: 0.8;">Результати досліджень та практичні висновки</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            
+            <div class="science-header reveal">
+                <h2 style="font-size: 2.5rem; color: #2d3748; margin-bottom: 20px;">Результати наукових досліджень</h2>
+            </div>
+
+            <div class="science-grid">
+                <div class="gamma-card reveal">
+                    <h4>Інтерактивність</h4>
+                    <p>Реалізовані модальні вікна для перегляду карток, складні слайдери та інтерактивні форми зворотного зв'язку.</p>
+                </div>
+                <div class="gamma-card reveal" style="transition-delay: 0.1s;">
+                    <h4>Тестування</h4>
+                    <p>Проведено комплексну перевірку адаптивності та оптимізацію швидкодії на різних пристроях і браузерах.</p>
+                </div>
+                <div class="gamma-card reveal" style="transition-delay: 0.2s;">
+                    <h4>Готовність</h4>
+                    <p>Програмний продукт повністю готовий до експлуатації, запуску та фінальної демонстрації комісії.</p>
+                </div>
+            </div>
+
+            <div class="results-box reveal">
+                <h3 style="font-size: 1.8rem; margin-bottom: 30px; border-left: 5px solid var(--primary); padding-left: 20px;">Досягнуті результати</h3>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-muted); margin-bottom: 25px;">
+                    У результаті проходження практики було створено багатосторінковий веб-сайт для Струпківського ліцею, який включає основні розділи: головну сторінку, сторінки педагогічного колективу, історії, новин та контактної інформації.
+                </p>
+                <div style="background: #f1f5f9; padding: 25px; border-radius: 20px; display: flex; align-items: center; gap: 20px;">
+                    <i class="fa-solid fa-mobile-screen-button" style="font-size: 2rem; color: var(--primary);"></i>
+                    <p style="font-weight: 600; color: var(--dark);">Сайт має зручну навігацію та адаптивний дизайн, що забезпечує його коректне використання на різних пристроях.</p>
+                </div>
+            </div>
+
+            <div class="conclusion-section reveal">
+                <h2 style="font-size: 2.5rem; margin-bottom: 30px; color: white;">Висновки</h2>
+                <p style="font-size: 1.15rem; line-height: 1.9; opacity: 0.9; margin-bottom: 30px;">
+                    Під час проходження виробничої практики у Струпківському ліцеї було закріплено теоретичні знання та набуто практичні навички роботи на посаді інженера-програміста. У процесі виконання завдань було ознайомлено з використанням інформаційних технологій у діяльності навчального закладу, а також виконано роботи з технічного обслуговування комп’ютерної техніки та програмного забезпечення.
+                </p>
+                <p style="font-size: 1.15rem; line-height: 1.9; opacity: 0.9;">
+                    Основним результатом практики стала розробка веб-сайту для ліцею, який забезпечує доступ до інформації про навчальний заклад та його діяльність. Практика сприяла формуванню професійних компетентностей та підготовці до подальшої діяльності у сфері інформаційних технологій.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="background: var(--dark); color: white; padding: 80px 0 40px; border-radius: 60px 60px 0 0; margin-top: 40px;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; margin-bottom: 60px;">
+                <div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 20px;">ІНТЕРАКТИВНЕ ПОРТФОЛІО</h3>
+                    <p style="opacity: 0.6; font-size: 0.9rem; margin-bottom: 20px;">Звіт про проходження виробничої практики магістрантки спеціальності 122 «Комп'ютерні науки».</p>
+                    <p style="font-weight: 700;">КНУ ім. Василя Стефаника</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Навігація</h4>
+                    <ul style="list-style: none; padding: 0; opacity: 0.6; line-height: 2;">
+                        <li><a href="index.html" style="color: white; text-decoration: none;">Головна</a></li>
+                        <li><a href="product.html" style="color: white; text-decoration: none;">Продукт</a></li>
+                        <li><a href="activity.html" style="color: white; text-decoration: none;">Діяльність</a></li>
+                        <li><a href="science.html" style="color: white; text-decoration: none;">Наука</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">База практики</h4>
+                    <ul style="list-style: none; padding: 0; opacity: 0.6; line-height: 2;">
+                        <li><i class="fa-solid fa-school" style="margin-right: 10px;"></i> Струпківський ліцей</li>
+                        <li><i class="fa-solid fa-location-dot" style="margin-right: 10px;"></i> с. Струпків, вул. Шевченка, 30</li>
+                        <li><i class="fa-solid fa-envelope" style="margin-right: 10px;"></i> school_str@ukr.net</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px; opacity: 0.4; font-size: 0.8rem;">
+                <p>&copy; 2026 Лахманюк Ганна Володимирівна. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+
+            // Back to Top visibility
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 500) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        }
+
+        document.getElementById('backToTop').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>

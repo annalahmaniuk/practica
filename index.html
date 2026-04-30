@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виробнича практика | Лахманюк Г.В. | Звіт</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        /* CLEAN FIX FOR LAYOUT */
+        html { scroll-padding-top: 150px; }
+        
+        .section-padding { padding: 120px 0; }
+        
+        .hero-premium {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(76, 29, 149, 0.8)), url('https://images.unsplash.com/photo-1541339907198-e08756dee81c?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 120px 0;
+            position: relative;
+        }
+
+        /* COMPACT CENTERED CARDS */
+        .flex-center-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .compact-card {
+            background: white;
+            width: 280px;
+            padding: 30px 20px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .compact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+            border-color: var(--primary);
+        }
+
+        .compact-card i {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .compact-card label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .compact-card span {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--dark);
+            line-height: 1.4;
+        }
+
+        /* TEXT OVERFLOW PROTECTION */
+        .compact-card p, .compact-card span {
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                ІНТЕРАКТИВНЕ <b>ПОРТФОЛІО</b>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Головна</a>
+                <a href="product.html">Продукт</a>
+                <a href="activity.html">Діяльність</a>
+                <a href="science.html">Наука</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="blob-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 4rem; align-items: center;">
+                <div class="animate-in">
+                    <span class="author-badge">Лахманюк Ганна Володимирівна</span>
+                    <h1 class="hero-title">Виробнича<br><span>практика</span></h1>
+                    <p class="hero-subtitle">Звіт про проходження виробничої практики • Спеціальність 122 «Комп'ютерні науки»</p>
+                    <div style="display: flex; gap: 20px;">
+                        <a href="product.html" class="btn">Програмний проєкт <i class="fa-solid fa-arrow-right" style="margin-left: 10px;"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="floating-icons">
+                        <i class="fa-brands fa-html5 icon-1"></i>
+                        <i class="fa-brands fa-css3-alt icon-2"></i>
+                        <i class="fa-brands fa-js icon-3"></i>
+                    </div>
+                    <div class="main-mockup">
+                        <img src="liceum_screenshot.png" alt="Проєкт">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- INFO CARDS -->
+    <section class="section-padding" style="background: #f8fafc;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 10px;">Відомості про практику</h2>
+                <p style="color: var(--text-muted);">Основна інформація про організацію процесу</p>
+            </div>
+
+            <div class="flex-center-grid">
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <label>Термін практики</label>
+                    <span>16.03 — 24.04.2026</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-school"></i>
+                    <label>Виробнича база</label>
+                    <span>Струпківський ліцей</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-user-gear"></i>
+                    <label>Робоче місце</label>
+                    <span>Інженер-програміст</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <label>Керівник від бази</label>
+                    <span>Бешкевич Г.М.</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <label>Керівник від факультету</label>
+                    <span>Іляш Ю.Ю.</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <label>Керівник від кафедри</label>
+                    <span>Петришин Л.Б.</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-users"></i>
+                    <label>Склад групи</label>
+                    <span>Індивідуально</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BASE INFO -->
+    <section class="section-padding" style="background: white;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h3 style="color: var(--primary); letter-spacing: 2px; font-size: 0.8rem; font-weight: 800;">УСТАНОВА</h3>
+                <h2 style="font-size: 2.5rem;">База практики</h2>
+            </div>
+
+            <div class="flex-center-grid">
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-signature"></i>
+                    <label>Назва</label>
+                    <span>Струпківський ліцей</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <label>Адреса</label>
+                    <span>с. Струпків, Коломийський р-н</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <label>Телефон</label>
+                    <span>(033433) 6-2405</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-at"></i>
+                    <label>Email</label>
+                    <span>school_str@ukr.net</span>
+                </div>
+                <div class="compact-card reveal">
+                    <i class="fa-solid fa-user-check"></i>
+                    <label>Керівник</label>
+                    <span>Бешкевич Г.М.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: ВИКОНАНА РОБОТА -->
+    <section class="section-padding" style="background: #f1f5f9; position: relative; overflow: hidden;">
+        <div class="container reveal">
+            <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 4rem; align-items: center; max-width: 1100px; margin: 0 auto; background: white; padding: 60px; border-radius: 40px; box-shadow: 0 40px 100px rgba(0,0,0,0.05);">
+                <div class="wide-card" style="text-align: left; position: relative; border: none; box-shadow: none; padding: 0;">
+                    <i class="fa-solid fa-quote-left" style="position: absolute; top: -20px; left: -10px; font-size: 4rem; opacity: 0.05; color: var(--primary);"></i>
+                    <h2 style="font-size: 2.8rem; margin-bottom: 25px; letter-spacing: -1px;">Виконана робота</h2>
+                    <p style="font-size: 1.2rem; line-height: 1.8; color: var(--dark); font-weight: 500; margin-bottom: 30px;">
+                        «У рамках практики було розроблено сучасний веб-сайт для Струпківського ліцею, який забезпечує доступ до основної інформації про навчальний заклад, освітній процес та педагогічний колектив.»
+                    </p>
+                    <a href="product.html" class="btn">Детальніше про проєкт <i class="fa-solid fa-chevron-right" style="margin-left: 10px;"></i></a>
+                </div>
+                <div style="position: relative;">
+                    <img src="liceum_screenshot.png" alt="Проєкт" style="width: 100%; border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.1); border: 1px solid rgba(0,0,0,0.05);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="background: var(--dark); color: white; padding: 80px 0 40px; border-radius: 60px 60px 0 0; margin-top: -40px; position: relative; z-index: 10;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1.5fr 1fr 1.5fr; gap: 4rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 60px; margin-bottom: 40px;">
+                <div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 20px;">ІНТЕРАКТИВНЕ ПОРТФОЛІО</h3>
+                    <p style="opacity: 0.6; font-size: 0.9rem; margin-bottom: 20px;">Звіт про проходження виробничої практики магістрантки спеціальності 122 «Комп'ютерні науки».</p>
+                    <p style="font-weight: 700;">КНУ ім. Василя Стефаника</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Навігація</h4>
+                    <ul style="list-style: none; padding: 0; opacity: 0.6; line-height: 2;">
+                        <li><a href="index.html" style="color: white; text-decoration: none;">Головна</a></li>
+                        <li><a href="product.html" style="color: white; text-decoration: none;">Продукт</a></li>
+                        <li><a href="activity.html" style="color: white; text-decoration: none;">Діяльність</a></li>
+                        <li><a href="science.html" style="color: white; text-decoration: none;">Наука</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px; font-size: 1.1rem;">База практики</h4>
+                    <p style="opacity: 0.6; margin-bottom: 10px;"><i class="fa-solid fa-school" style="margin-right: 10px;"></i> Струпківський ліцей</p>
+                    <p style="opacity: 0.6; margin-bottom: 10px;"><i class="fa-solid fa-location-dot" style="margin-right: 10px;"></i> с. Струпків, вул. Шевченка, 30</p>
+                    <p style="opacity: 0.6;"><i class="fa-solid fa-envelope" style="margin-right: 10px;"></i> school_str@ukr.net</p>
+                </div>
+            </div>
+            <div style="text-align: center; opacity: 0.4; font-size: 0.9rem;">
+                <p>&copy; 2026 Лахманюк Ганна Володимирівна. Всі права захищені.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></div>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+
+            // Back to Top visibility
+            const btn = document.getElementById('backToTop');
+            if (window.scrollY > 500) {
+                btn.classList.add('visible');
+            } else {
+                btn.classList.remove('visible');
+            }
+        }
+
+        document.getElementById('backToTop').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>

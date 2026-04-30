@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автор | Лахманюк Г.В.</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        .author-container { display: grid; grid-template-columns: 400px 1fr; gap: 4rem; align-items: center; margin-top: 4rem; }
+        .author-photo-frame { width: 100%; height: 500px; background: #e2e8f0; border-radius: 32px; overflow: hidden; position: relative; border: 8px solid white; box-shadow: var(--shadow); }
+        .author-photo-frame img { width: 100%; height: 100%; object-fit: cover; }
+        .social-links { display: flex; gap: 1.5rem; margin-top: 2rem; }
+        .social-link { width: 50px; height: 50px; background: var(--white); color: var(--primary); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; transition: var(--transition); box-shadow: var(--shadow); text-decoration: none; }
+        .social-link:hover { background: var(--primary); color: var(--white); transform: translateY(-5px); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="index.html" class="nav-logo">GRAD.REPORT</a>
+            <div class="nav-links">
+                <a href="index.html">Головна</a>
+                <a href="product.html">Продукт</a>
+                <a href="activity.html">Діяльність</a>
+                <a href="science.html">Наука</a>
+                <a href="author.html" class="active">Автор</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <div class="animate-in">
+                <h1>Про авторку</h1>
+                <p style="font-size: 1.2rem; color: var(--text-muted);">Магістрантка та розробниця проєкту</p>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="author-container animate-in">
+                <div class="author-photo-frame">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600" alt="Лахманюк Ганна">
+                </div>
+                <div>
+                    <h2 style="font-size: 3rem; margin-bottom: 0.5rem;">Лахманюк Ганна</h2>
+                    <h4 style="color: var(--primary); margin-bottom: 1.5rem;">Спеціальність 122 «Комп’ютерні науки»</h4>
+                    <p style="font-size: 1.1rem; margin-bottom: 2rem;">Студентка магістратури Карпатського національного університету. Спеціалізуюся на веброзробці, UX/UI дизайні та проєктуванні інформаційних систем. Під час практики реалізувала повний цикл розробки веб-ресурсу для освітнього закладу.</p>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Лахманюк Ганна • Виробнича практика</p>
+        </div>
+    </footer>
+
+</body>
+</html>
